@@ -29,7 +29,7 @@ The nucleotide sequences for filtering. RaptRanker extracts only the sequences w
 ### add_forward_primer,add_reverse_primer
 The nucleotide sequences for secondary structure prediction. Please note that they are "a primer-binding region" (they are in template aptamer sequence of SELEX), it is not "a primer sequence". 
 
-For example, if the template sequence is `TAATACGACTCACTATA-GGGAGCAGGAGAGAGGTCAGATG-N40-CCTATGCGTGCTAGTGTGA (T7 promoter - forward primer binding region - random region - reverse primer binding region)`, the parameters should be set as like following.
+For example, if the template sequence is `TAATACGACTCACTATA-GGGAGCAGGAGAGAGGTCAGATG-N40-CCTATGCGTGCTAGTGTGA` (T7 promoter - forward primer binding region - random region - reverse primer binding region), the parameters should be set as following.
 
 ```
 "forward_primer":"TAATACGACTCACTATAGGGAGCAGGAGAGAGGTCAGATG",

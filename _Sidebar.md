@@ -1,5 +1,5 @@
 # Instllation
-Compiling from source
+[Compiling from source](https://github.com/hmdlab/RaptRanker/wiki/Compiling-from-source)
 
 # Manual 
 Basic usage

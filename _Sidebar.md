@@ -3,7 +3,7 @@
 
 # Manual 
 Basic usage
-The parameter file
+[The parameter file](https://github.com/hmdlab/RaptRanker/wiki/The-parameter-file)
 Result viewer
 
 # Documents

@@ -1,4 +1,4 @@
-# Instllation
+# Installation
 [Compiling from source](https://github.com/hmdlab/RaptRanker/wiki/Compiling-from-source)
 
 # Manual 

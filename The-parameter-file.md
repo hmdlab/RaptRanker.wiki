@@ -66,7 +66,7 @@ The analysis_dbfile is the another RaptRanker's outputs. This is a sqlite3 datab
 
 The analysis_output_path is the output path for intermediate files and score CSV. Please set analysis_output_path as `/full/path/to/output/`.  We recommend use same directory for analysis_output_path and  the path to analysis_dbfile.
 
-For example, once you have run an analysis in RaptRanker, if you want to see the results in different clustering parameters (window size, threshold, etc), you should change only the analysis_dbfile and analysis_output_path. Then, you can use the previous secondary structure prediction results (and reduce the time to run).
+For example, once you have run an analysis in RaptRanker, if you want to see the results in different clustering parameters (window size, threshold, etc), you should change only the analysis_dbfile and analysis_output_path. In this case, RaptRanker use the previous secondary structure prediction results, and reduce the time to run. 
 Also, if you add a new round, you don't have to change the experiment_dbfile. RaptRanker input new sequences and analyze them additionaly. (This is determined by the input_file_list information.) 
 In the same SELEX analysis, you need to change the experiment_dbfile only when you change the filtering parameter.
 

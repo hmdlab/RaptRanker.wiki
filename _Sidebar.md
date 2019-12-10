@@ -7,4 +7,4 @@
 Result viewer
 
 # Documents
-Parameter File Template
+[Parameter File Template](https://github.com/hmdlab/RaptRanker/wiki/Parameter-File-Template)

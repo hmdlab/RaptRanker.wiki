@@ -52,11 +52,23 @@ The following is an example when input three FASTQ files (5R--7R).
       "round_id":7,
       "round_name":"Round7",
       "file_path":"/path/to/7R.fastq"
-    } #In the end of input file list (between "}" and "]"), "," is NOT need.
+    }
   ],
 ...
 ```
 Please note that "," needs at after "}" in case of there is next input file, and "," DO NOT need between "}" and "]" (in the case of the last input file).
+
+### experiment_dbfile, analysis_output_path, analysis_dbfile
+The experiment_dbfile is the one of RaptRanker's outputs. This is a sqlite3 database file which records all unique sequences, thier secondary structure, Frequecy and Enrichment score. **These records are identical unless the I/O or filtering parameters are changed.** So it's like, "output for one SELEX experiment".
+Please set this parameter in the form of `/full/path/to/filname.sqlite3`. 
+
+The analysis_dbfile is the another RaptRanker's outputs. This is a sqlite3 database file which records all subsequences, clustering results, and so on. **These records are identical unless the clustering parameters are changed.** Please set analysis_dbfile in the form of `/full/path/to/output/filname.sqlite3`. 
+
+The analysis_output_path is the output path for intermediate files and score CSV. Please set analysis_output_path as `/full/path/to/output/`.  We recommend use same directory for analysis_output_path and  the path to analysis_dbfile.
+
+For example, once you have run an analysis in RaptRanker, if you want to see the results in different clustering parameters (window size, threshold, etc), you could change only the analysis_dbfile and analysis_output_path, then you could use the previous secondary structure prediction results (and reduce the time to run).
+
+
 
 ## Parameters for filtering
 ### forward_primer,reverse_primer

@@ -59,16 +59,16 @@ The following is an example when input three FASTQ files (5R--7R).
 Please note that "," needs at after "}" in case of there is next input file, and "," DO NOT need between "}" and "]" (in the case of the last input file).
 
 ### experiment_dbfile, analysis_output_path, analysis_dbfile
-The experiment_dbfile is the one of RaptRanker's outputs. This is a sqlite3 database file which records all unique sequences, thier secondary structure, Frequecy and Enrichment score. **These records are identical unless the I/O or filtering parameters are changed.** So it's like, "output for one SELEX experiment".
+The experiment_dbfile is the one of RaptRanker's outputs. This is a sqlite3 database file which records all unique sequences, thier secondary structure, Frequecy and Enrichment score. **These records are identical unless the filtering parameters are changed.** So it's like, "output for one inputted SELEX experiment".
 Please set this parameter in the form of `/full/path/to/filname.sqlite3`. 
 
-The analysis_dbfile is the another RaptRanker's outputs. This is a sqlite3 database file which records all subsequences, clustering results, and so on. **These records are identical unless the clustering parameters are changed.** Please set analysis_dbfile in the form of `/full/path/to/output/filname.sqlite3`. 
+The analysis_dbfile is the another RaptRanker's outputs. This is a sqlite3 database file which records all subsequences, clustering results, and so on. **These records are identical unless the clustering parameters are changed.** So it's like, "output for one RaptRanker clustering". Please set analysis_dbfile in the form of `/full/path/to/output/filname.sqlite3`. 
 
 The analysis_output_path is the output path for intermediate files and score CSV. Please set analysis_output_path as `/full/path/to/output/`.  We recommend use same directory for analysis_output_path and  the path to analysis_dbfile.
 
-For example, once you have run an analysis in RaptRanker, if you want to see the results in different clustering parameters (window size, threshold, etc), you could change only the analysis_dbfile and analysis_output_path, then you could use the previous secondary structure prediction results (and reduce the time to run).
-
-
+For example, once you have run an analysis in RaptRanker, if you want to see the results in different clustering parameters (window size, threshold, etc), you should change only the analysis_dbfile and analysis_output_path. Then, you can use the previous secondary structure prediction results (and reduce the time to run).
+Also, if you add a new round, you don't have to change the experiment_dbfile. RaptRanker input new sequences and analyze them additionaly. (This is determined by the input_file_list information.) 
+In the same SELEX analysis, you need to change the experiment_dbfile only when you change the filtering parameter.
 
 ## Parameters for filtering
 ### forward_primer,reverse_primer

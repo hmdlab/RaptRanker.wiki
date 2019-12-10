@@ -1,6 +1,6 @@
  RaptRanker input parameters with a json file. Template file is [here]().
 
-The basic rule of json file is following. Be careful that some `{ }`, `[]`, `,`, `:` and `""` are need for json format.
+The basic rule of json file is following. Be careful that some `{ }`, `[]`, `,`, `:` and `""` are needed for json format.
 
 ```
 {
@@ -90,3 +90,30 @@ For example, if the template sequence is `TAATACGACTCACTATA-GGGAGCAGGAGAGAGGTCAG
 The upper/lower limits of the length of **random region**. RaptRanker extracts only the random regions whose lengths L are sequence_minimum_length ≤ L ≤ sequence_maximum_length. We usually use +-5nt from the design (ex. 30N -> `"sequence_maximum_length":35,` and `"sequence_minimum_length":25,`).
 
 ## Prameters for clustering
+**These parameters affect clustering and AME calculations. If you are not sure, we recommend that you leave the default.**
+### wide_length
+This is the length of subsequences. Default is 10.
+
+### nucleotide_weight
+This parameter representing the weight of the sequence information in clustering. If this value is large, the sequence information becomes more emphasized than the secondary structure information, and therefore more strict matching of the nucleotide sequences between entries is required to be clustered together. Default is 0.5.
+
+### cosine_distance
+This is a parameter for SketchSort; an upper limit of cosine distance between vectors. Default is 0.001.
+
+### missing_ratio
+This is a parameter for SketchSort; an upper limit of the expectation value for false negatives. Default is 0.00001.
+
+## Extra parameters
+**These parameters are not required. Use as needed.**
+### exKmer
+This parameter needs bool value (true or false). If this parameter is true, RaptRanker calculates AKE in addition to AME. Default is `"exKmer":false,`
+
+### add_binding, binding_file_path
+The add_binding needs bool value (true or false). If this parameter is true, RaptRanker input binding flags from the binding_file_path. The binding_file is a CSV file which have sequence (random region only) and flag (TRUE:1 or FALSE:0) as following,
+
+```
+ATCAGTCAGTTGCA,0
+ACTGATCGCACACA,1
+ACAGTCAAAACACC,1
+...
+``` 

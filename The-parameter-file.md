@@ -1,4 +1,4 @@
- RaptRanker input parameters with a json file. Template file is [here]().
+ RaptRanker input parameters with a json file. Template file is [here](https://github.com/hmdlab/RaptRanker/wiki/Parameter-File-Template).
 
 The basic rule of json file is following. Be careful that some `{ }`, `[]`, `,`, `:` and `""` are needed for json format.
 

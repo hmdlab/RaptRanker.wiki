@@ -22,6 +22,7 @@ The basic rule of json file is following. Be careful that some `{ }`, `[]`, `,`,
 ## Parameters for I/O
 ### file_type
 Set the FASTA(1) or FASTQ(2) format. For example, if you input .fastq files you would write as `"file_type":2,`.
+**Note that in both cases, the input file must not contain any base other than "ACG(T/U)", such as "N". The input FASTA/FASTQ files are expected to be quality filtered.**
 
 ### input_file_nums
 The number of input files.
@@ -60,9 +61,9 @@ Please note that "," needs at after "}" in case of there is next input file, and
 
 ### experiment_dbfile, analysis_output_path, analysis_dbfile
 The experiment_dbfile is the one of RaptRanker's outputs. This is a sqlite3 database file which records all unique sequences, thier secondary structure, Frequecy and Enrichment score. **These records are identical unless the filtering parameters are changed.** So it's like, "output for one inputted SELEX experiment".
-Please set this parameter in the form of `/full/path/to/filname.sqlite3`. 
+Please set this parameter in the form of `/full/path/to/filename.sqlite3`. 
 
-The analysis_dbfile is the another RaptRanker's outputs. This is a sqlite3 database file which records all subsequences, clustering results, and so on. **These records are identical unless the clustering parameters are changed.** So it's like, "output for one RaptRanker clustering". Please set analysis_dbfile in the form of `/full/path/to/output/filname.sqlite3`. 
+The analysis_dbfile is the another RaptRanker's outputs. This is a sqlite3 database file which records all subsequences, clustering results, and so on. **These records are identical unless the clustering parameters are changed.** So it's like, "output for one RaptRanker clustering". Please set analysis_dbfile in the form of `/full/path/to/output/filename.sqlite3`. 
 
 The analysis_output_path is the output path for intermediate files and score CSV. Please set analysis_output_path as `/full/path/to/output/`.  We recommend use same directory for analysis_output_path and  the path to analysis_dbfile.
 

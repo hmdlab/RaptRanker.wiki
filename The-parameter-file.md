@@ -65,7 +65,7 @@ Please set this parameter in the form of `/full/path/to/filename.sqlite3`.
 
 The analysis_dbfile is the another RaptRanker's outputs. This is a sqlite3 database file which records all subsequences, clustering results, and so on. **These records are identical unless the clustering parameters are changed.** So it's like, "output for one RaptRanker clustering". Please set analysis_dbfile in the form of `/full/path/to/output/filename.sqlite3`. 
 
-The analysis_output_path is the output path for intermediate files and score CSV. Please set analysis_output_path as `/full/path/to/output/`.  We recommend use same directory for analysis_output_path and  the path to analysis_dbfile.
+The analysis_output_path is the output path for intermediate files and score CSV. Please set analysis_output_path as `/full/path/to/output/`.  We recommend use same directory for analysis_output_path and  the path to analysis_dbfile. **This parameter must end with "/".**
 
 For example, once you have run an analysis in RaptRanker, if you want to see the results in different clustering parameters (window size, threshold, etc), you should change only the analysis_dbfile and analysis_output_path. In this case, RaptRanker use the previous secondary structure prediction results, and reduce the time to run. 
 Also, if you add a new round, you don't have to change the experiment_dbfile. RaptRanker input new sequences and analyze them additionaly. (This is determined by the input_file_list information.) 

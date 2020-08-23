@@ -107,10 +107,13 @@ This is a parameter for SketchSort; an upper limit of the expectation value for 
 ## Extra parameters
 **These parameters are not required. Use as needed.**
 ### exKmer
-This parameter needs bool value (true or false). If this parameter is true, RaptRanker calculates AKE in addition to AME. Default is `"exKmer":false,`
+**This parameter is obsolete. Please use parameters listed below.**
+
+### calcAKFandAKE, calcBMFandBME, calcBKFandBKE
+This parameter needs bool value (`true` or `false`). If this parameter is `true`, RaptRanker calculates each score. Default is `false`
 
 ### add_binding, binding_file_path
-The add_binding needs bool value (true or false). If this parameter is true, RaptRanker input binding flags from the binding_file_path. The binding_file is a CSV file which have sequence (random region only) and flag (TRUE:1 or FALSE:0) as following,
+The add_binding needs bool value (`true` or `false`). If this parameter is true, RaptRanker input binding flags from the binding_file_path. The binding_file is a CSV file which have sequence (random region only) and flag (TRUE:1 or FALSE:0) as following,
 
 ```
 ATCAGTCAGTTGCA,0

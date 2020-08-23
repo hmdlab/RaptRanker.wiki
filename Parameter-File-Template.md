@@ -38,7 +38,9 @@
   "missing_ratio":0.00001,
 
 
-  "exKmer":false,
+  "calcAKFandAKE":false,
+  "calcBMFandBME":false,
+  "calcBKFandBKE":false,
   "add_binding":false,
   "binding_file_path":"/path/to/binding.txt"
 }
